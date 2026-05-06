@@ -1,0 +1,7 @@
+services:
+  laboratory:
+    image: eclipse-temurin:21
+    working_dir: /app
+    volumes:
+      - ./:/app
+    command: sh -c "javac Main.java && java Main"
